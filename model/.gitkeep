@@ -1,0 +1,4 @@
+# Placeholder file to ensure the model directory is included in version control
+# Add your model files here:
+# - res10_300x300_ssd_iter_140000.caffemodel
+# - deploy.prototxt

@@ -1,0 +1,23 @@
+{
+    "confidence_threshold": 0.5,
+    "control_box_size": [
+        220,
+        240
+    ],
+    "use_keyboard_alternative": true,
+    "keyboard_controls": {
+        "up": "w",
+        "down": "s",
+        "left": "a",
+        "right": "d"
+    },
+    "click_position": [
+        500,
+        500
+    ],
+    "feathering": {
+        "enabled": true,
+        "feather_duration": 0.1,
+        "feather_threshold": 50
+    }
+}
